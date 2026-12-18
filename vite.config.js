@@ -2,7 +2,8 @@ import { defineConfig } from 'vite'
 import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
 
-// https://vite.dev/config/
+// base './' keeps asset paths valid on GitHub Pages, Netlify and Vercel alike
 export default defineConfig({
-  plugins: [react(),  tailwindcss()],
+  base: './',
+  plugins: [react(), tailwindcss()],
 })
